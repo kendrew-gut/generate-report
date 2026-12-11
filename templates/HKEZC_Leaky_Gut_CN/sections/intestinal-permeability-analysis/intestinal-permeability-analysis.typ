@@ -19,7 +19,7 @@
 
   #text(primary)[腸道腸道屏障通透性指標 Intestinal Permeability Biomarkers *\#1*]：\ 分泌型免疫球蛋白 *A Secretory IgA*
 
-  #accent-highlight[檢測結果 Result: #underline[#report.intestinal_permeability.biomarkers.iga µg/mL]] #h(
+  #accent-highlight[檢測結果 Result: #underline[#numfmt(report.intestinal_permeability.biomarkers.iga) µg/mL]] #h(
     1em,
   ) #gray-highlight[參考數值 Reference range: 637.5--2,550 µg/mL]
 
@@ -39,7 +39,7 @@
 
   #text(primary)[腸道腸道屏障通透性指標 Intestinal Permeability Biomarkers *\#2*]：\ 連鎖蛋白家族胜肽 *Zonulin family peptides (ZFP)*
 
-  #accent-highlight[檢測結果 Result: #underline[#report.intestinal_permeability.biomarkers.zfp ng/mL]] #h(
+  #accent-highlight[檢測結果 Result: #underline[#numfmt(report.intestinal_permeability.biomarkers.zfp) ng/mL]] #h(
     1em,
   ) #gray-highlight[參考數值 Reference range: \<40 ng/mL]
 

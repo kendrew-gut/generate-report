@@ -18,7 +18,7 @@
 
   #text(primary)[腸道炎症指標 Gut Inflammation Biomarkers *\#1*]： 鈣衛蛋白 *Calprotectin*
 
-  #accent-highlight[檢測結果 Result: #underline[#report.gut_inflammation.biomarkers.calprotectin µg/g]] #h(
+  #accent-highlight[檢測結果 Result: #underline[#numfmt(report.gut_inflammation.biomarkers.calprotectin) µg/g]] #h(
     1em,
   ) #gray-highlight[參考數值 Reference range: \<125 µg/g]
 
@@ -34,7 +34,7 @@
 
   #text(primary)[腸道炎症指標 Gut Inflammation Biomarkers *\#2*]： 乳鐵蛋白 *Fecal Lactoferrin*
 
-  #accent-highlight[檢測結果 Result: #underline[#report.gut_inflammation.biomarkers.fecal_lactoferrin µg/mL]] #h(
+  #accent-highlight[檢測結果 Result: #underline[#numfmt(report.gut_inflammation.biomarkers.fecal_lactoferrin) µg/mL]] #h(
     1em,
   ) #gray-highlight[參考數值 Reference range: \<7.2 µg/mL]
 

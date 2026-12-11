@@ -18,6 +18,14 @@
 #let accent-highlight(body) = highlight(top-edge: 1em, bottom-edge: -0.25em, fill: accent-container, body)
 #let gray-highlight(body) = highlight(top-edge: 1em, bottom-edge: -0.25em, fill: gray.lighten(40%), body)
 
+#let numfmt(num, display-zero: [Not detected]) = {
+  if num == 0 and display-zero != none {
+    display-zero
+  } else {
+    strfmt("{:.2}", num)
+  }
+}
+
 #let imu-blot-logo = {
   set text(tracking: -0.3pt)
   box(fill: primary, inset: 2.5pt)[#text(white)[IMU-Blot ]#accented[Plus]]
