@@ -49,7 +49,7 @@
     }),
   )
   show heading.where(level: 2): set text(size: 15pt, fill: primary, weight: "semibold")
-  set text(size: 11pt, font: ("Inter", "Noto Sans HK"), weight: 500, features: ("cv05",), lang: "zh", region: "hk")
+  set text(size: 11pt, font: ("Inter", "Noto Sans HK"), weight: 450, features: ("cv05",), lang: "zh", region: "hk")
   set underline(offset: 0.17em)
   set par(justify: true)
   show math.equation: set text(font: "Inter")

@@ -17,6 +17,7 @@ pub fn templates() -> &'static [&'static str] {
         "Gleneagles_CN (white label)",
         "Platinum_ENG",
         "HKEZC_CN",
+        "HKEZC_Leaky_Gut_CN"
     ]
 }
 
